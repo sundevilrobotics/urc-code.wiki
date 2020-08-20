@@ -2,4 +2,9 @@
 
 Here, you will find helpful links, tutorials, and other pages relating to how our team is organized, how ROS works, and other information about the University Rover Challenge!
 
-**New members, please read the page FIXME for information on how to get started with installing all of our software programs.**
+**New members, please read pages 2-3 for information on how to get started with installing all of our software programs.**
+
+### Table of Contents:
+1. [Introduction to the University Rover Challenge](https://github.com/sundevilrobotics/urc-code/wiki/1.-Introduction-to-URC)
+2. [Installing an Ubuntu 18.04 Distribution](https://github.com/sundevilrobotics/urc-code/wiki/2.-Installing-Ubuntu-18.04)
+3. [ROS (C++) With Git From The Ground Up Tutorial Series](https://github.com/sundevilrobotics/urc-code/wiki/3.-ROS-With-Git-From-The-Ground-Up-Tutorial-Series)
