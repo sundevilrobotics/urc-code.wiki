@@ -2,7 +2,7 @@
 
 Here, you will find helpful links, tutorials, and other pages relating to how our team is organized, how ROS works, and other information about the University Rover Challenge!
 
-**New members, please read pages 0, 2, and 3 for information on how to get started with installing all of our software programs.**
+**New members, please read pages 0-4 for information on how to get started with installing all of our software programs.** Other pages are optional, but highly recommended!
 
 ### Table of Contents:
 0. [What is GitHub and How We Use It](https://github.com/sundevilrobotics/urc-code/wiki/0.-What-is-GitHub)
