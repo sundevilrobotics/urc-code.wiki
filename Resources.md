@@ -12,9 +12,13 @@ If you know of any good learning resources (video, PDF, webpage, etc.) for the s
 ### General Algorithms and Filters
 * _Kalman Filter_ `Video series on Kalman Filters:` [SPECIAL TOPICS 1 - THE KALMAN FILTER](https://www.youtube.com/playlist?list=PLX2gX-ftPVXU3oUFNATxGXY90AULiqnWT)
 * _Kalman Filter_ `Alternate video series on Kalman Filters with MATLAB:` [Tutorial: Kalman Filter with MATLAB example part1](https://www.youtube.com/watch?v=FkCT_LV9Syk)
-* _Localization_ `Article explaining localization:` https://www.robotshop.com/community/blog/show/robot-localization-so-a-robot-really-knows-where-it-is
-* _Odometry_ `Video(s) on odometry and other mobile robot controls:` [Control of Mobile Robots – Odometry](https://www.youtube.com/watch?v=mHF5KezEl1c)
 * _Quadtree_ `Quadtree Video Tutorial (JavaScript):` [Coding Challenge #98.1: Quadtree - Part 1](https://www.youtube.com/watch?v=OJxEcs0w_kE)
+
+### Localization
+* _Localization_ `Article explaining localization:` https://www.robotshop.com/community/blog/show/robot-localization-so-a-robot-really-knows-where-it-is
+
+### Odometry
+* _Odometry_ `Video(s) on odometry and other mobile robot controls:` [Control of Mobile Robots – Odometry](https://www.youtube.com/watch?v=mHF5KezEl1c)
 
 ### Navigation
 * _ROS_ `ROS Navigation Stack:` http://wiki.ros.org/navigation
