@@ -1,5 +1,5 @@
 # Resources
-If you know of any good learning resources (video, PDF, webpage, etc.) for the software team, please edit this page and place its link along with a short description of the resource below a categorical header. _Notice: categories (headers) are alphabetized and the individual resources in each category are alphabetized by topic._
+If you know of any good learning resources (video, PDF, webpage, etc.) for the software team, please edit this page and place its link along with a short description of the resource below a categorical header. Notice: **categories** (headers) are alphabetized and the individual resources in each category are alphabetized by _topic_. Ctrl-F is your friend!
 
 ## Git/GitHub
 * _Branching_ `Original Git branching model:` https://nvie.com/posts/a-successful-git-branching-model/
@@ -17,10 +17,17 @@ If you know of any good learning resources (video, PDF, webpage, etc.) for the s
 * _Quadtree_ `Quadtree Video Tutorial (JavaScript):` [Coding Challenge #98.1: Quadtree - Part 1](https://www.youtube.com/watch?v=OJxEcs0w_kE)
 
 ### Elevation Data
-* `` https://gis.stackexchange.com/questions/71128/reading-national-elevation-dataset-arcgrid-gridfloat-img-with-python-only-tool
+* _Read Data_ `` https://gis.stackexchange.com/questions/71128/reading-national-elevation-dataset-arcgrid-gridfloat-img-with-python-only-tool
+
+### Navigation
+* _ROS_ `ROS Navigation Stack:` http://wiki.ros.org/navigation
 
 ### Path Planning
 * _A*_ `Video explanation and example:` [Path Finding Algorithm [A* Algorithm]](https://www.youtube.com/watch?v=pKnV6ViDpAI)
+* _A*_ `Explanation and example code:` https://www.geeksforgeeks.org/a-search-algorithm/
 * _D* Lite_ `Video of history and explanation of D* Lite vs. A*:` [Intro to Path Planning: D* Lite vs. A*](https://www.youtube.com/watch?v=skK-3UfcXW0)
 * _Multi-resolution Field D*_ `PDF research article:` [Multi-resolution Field D*](https://www.ri.cmu.edu/pub_files/pub4/ferguson_david_2006_1/ferguson_david_2006_1.pdf)
 * _Multipath Adaptive A*_ `Video showcasing work:` [ICAPS 2014: Jorge Baier on "Making A* Run Faster than D*-Lite for Path-Planning in Partially ..."](https://www.youtube.com/watch?v=_KtY9ynfkrs)
+
+### SDRC Gist
+* _SDRC Gist_ `More links:` https://gist.github.com/bjrice13/b6eee58595a08d9f918d6a7f3c487b41
