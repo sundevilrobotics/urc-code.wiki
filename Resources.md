@@ -1,0 +1,26 @@
+# Resources
+If you know of any good learning resources (video, PDF, webpage, etc.) for the software team, please edit this page and place its link along with a short description of the resource below a categorical header. _Notice: categories (headers) are alphabetized and the individual resources in each category are alphabetized by topic._
+
+## Git/GitHub
+* _Branching_ `Original Git branching model:` https://nvie.com/posts/a-successful-git-branching-model/
+* _Issues_ `Official video tutorial on Issues:` [GitHub Issues • A Quick Look](https://www.youtube.com/watch?v=TJlYiMp8FuY)
+
+## Image Processing
+* _OpenCV (Python)_ `How to increase fps by multithreading Python:` https://www.pyimagesearch.com/2015/12/21/increasing-webcam-fps-with-python-and-opencv/
+
+## Localization and Navigation
+### General Algorithms and Filters
+* _Kalman Filter_ `Video series on Kalman Filters:` [SPECIAL TOPICS 1 - THE KALMAN FILTER](https://www.youtube.com/playlist?list=PLX2gX-ftPVXU3oUFNATxGXY90AULiqnWT)
+* _Kalman Filter_ `Alternate video series on Kalman Filters with MATLAB:` [Tutorial: Kalman Filter with MATLAB example part1](https://www.youtube.com/watch?v=FkCT_LV9Syk)
+* _Localization_ `Article explaining localization:` https://www.robotshop.com/community/blog/show/robot-localization-so-a-robot-really-knows-where-it-is
+* _Odometry_ `Video(s) on odometry and other mobile robot controls:` [Control of Mobile Robots – Odometry](https://www.youtube.com/watch?v=mHF5KezEl1c)
+* _Quadtree_ `Quadtree Video Tutorial (JavaScript):` [Coding Challenge #98.1: Quadtree - Part 1](https://www.youtube.com/watch?v=OJxEcs0w_kE)
+
+### Elevation Data
+* `` https://gis.stackexchange.com/questions/71128/reading-national-elevation-dataset-arcgrid-gridfloat-img-with-python-only-tool
+
+### Path Planning
+* _A*_ `Video explanation and example:` [Path Finding Algorithm [A* Algorithm]](https://www.youtube.com/watch?v=pKnV6ViDpAI)
+* _D* Lite_ `Video of history and explanation of D* Lite vs. A*:` [Intro to Path Planning: D* Lite vs. A*](https://www.youtube.com/watch?v=skK-3UfcXW0)
+* _Multi-resolution Field D*_ `PDF research article:` [Multi-resolution Field D*](https://www.ri.cmu.edu/pub_files/pub4/ferguson_david_2006_1/ferguson_david_2006_1.pdf)
+* _Multipath Adaptive A*_ `Video showcasing work:` [ICAPS 2014: Jorge Baier on "Making A* Run Faster than D*-Lite for Path-Planning in Partially ..."](https://www.youtube.com/watch?v=_KtY9ynfkrs)
