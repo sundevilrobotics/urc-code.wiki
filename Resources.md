@@ -16,9 +16,6 @@ If you know of any good learning resources (video, PDF, webpage, etc.) for the s
 * _Odometry_ `Video(s) on odometry and other mobile robot controls:` [Control of Mobile Robots – Odometry](https://www.youtube.com/watch?v=mHF5KezEl1c)
 * _Quadtree_ `Quadtree Video Tutorial (JavaScript):` [Coding Challenge #98.1: Quadtree - Part 1](https://www.youtube.com/watch?v=OJxEcs0w_kE)
 
-### Elevation Data
-* _Read Data_ `` https://gis.stackexchange.com/questions/71128/reading-national-elevation-dataset-arcgrid-gridfloat-img-with-python-only-tool
-
 ### Navigation
 * _ROS_ `ROS Navigation Stack:` http://wiki.ros.org/navigation
 
