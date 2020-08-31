@@ -1,6 +1,9 @@
 # Resources
 If you know of any good learning resources (video, PDF, webpage, etc.) for the software team, please edit this page and place its link along with a short description of the resource below a categorical header. Notice: **categories** (headers) are alphabetized and the individual resources in each category are alphabetized by _topic_. Ctrl-F is your friend!
 
+## C++ and Other Languages
+* _C++_ `Long, but easy to understand, video series on C++:` [C++ Programming Tutorials Playlist](https://www.youtube.com/playlist?list=PLAE85DE8440AA6B83)
+
 ## Git/GitHub
 * _Branching_ `Original Git branching model:` https://nvie.com/posts/a-successful-git-branching-model/
 * _Issues_ `Official video tutorial on Issues:` [GitHub Issues • A Quick Look](https://www.youtube.com/watch?v=TJlYiMp8FuY)
