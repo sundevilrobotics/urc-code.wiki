@@ -9,3 +9,5 @@ Here, you will find helpful links, tutorials, and other pages relating to how ou
 1. [Introduction to the University Rover Challenge](https://github.com/sundevilrobotics/urc-code/wiki/1.-Introduction-to-URC)
 2. [Installing an Ubuntu 18.04 Distribution](https://github.com/sundevilrobotics/urc-code/wiki/2.-Installing-Ubuntu-18.04)
 3. [ROS (C++) With Git From The Ground Up Tutorial Series](https://github.com/sundevilrobotics/urc-code/wiki/3.-ROS-With-Git-From-The-Ground-Up-Tutorial-Series)
+4. [Common ROS Unix Debugging Help](https://github.com/sundevilrobotics/urc-code/wiki/Common-ROS-Unix-Debugging-Help)
+5. [Resources](https://github.com/sundevilrobotics/urc-code/wiki/Resources)
