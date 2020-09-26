@@ -23,6 +23,12 @@ If you know of any good learning resources (video, PDF, webpage, etc.) for the s
 ### Odometry
 * _Odometry_ `Video(s) on odometry and other mobile robot controls:` [Control of Mobile Robots – Odometry](https://www.youtube.com/watch?v=mHF5KezEl1c)
 
+### SLAM
+
+* _SLAM Explanation_ `A simple explanation of SLAM:` https://blog.cometlabs.io/teaching-robots-presence-what-you-need-to-know-about-slam-9bf0ca037553
+* _RTAB-MAP_ `A robust VSLAM algorithm with lots of documentation:` http://introlab.github.io/rtabmap/
+* _Google Cartographer_ `A more traditional SLAM algorithm maintained by Google:` https://google-cartographer-ros.readthedocs.io/en/latest/
+
 ### Navigation
 * _ROS_ `ROS Navigation Stack:` http://wiki.ros.org/navigation
 
