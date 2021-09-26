@@ -10,5 +10,6 @@ Here, you will find helpful links, tutorials, and other pages relating to how ou
 2. [Installing an Ubuntu 18.04 Distribution](https://github.com/sundevilrobotics/urc-code/wiki/2.-Installing-Ubuntu-18.04)
 3. [ROS (C++) With Git From The Ground Up Tutorial Series](https://github.com/sundevilrobotics/urc-code/wiki/3.-ROS-With-Git-From-The-Ground-Up-Tutorial-Series)
 4. [Learning ROS through Simulation](https://github.com/sundevilrobotics/urc-code/wiki/4.-Learning-ROS-through-Simulation)
-5. [Common ROS Unix Debugging Help](https://github.com/sundevilrobotics/urc-code/wiki/Common-ROS-Unix-Debugging-Help)
-6. [Resources](https://github.com/sundevilrobotics/urc-code/wiki/Resources)
+5. [Building ROS Melodic with Python 3 Support](https://github.com/sundevilrobotics/urc-code/wiki/5.-Building-ROS-Melodic-with-Python-3-Support)
+6. [Common ROS Unix Debugging Help](https://github.com/sundevilrobotics/urc-code/wiki/Common-ROS-Unix-Debugging-Help)
+7. [Resources](https://github.com/sundevilrobotics/urc-code/wiki/Resources)
